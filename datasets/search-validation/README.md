@@ -1,0 +1,7 @@
+# Search validation sample
+
+This catalog-level benchmark uses 30 distinct Amazon Berkeley Objects SKUs across backpacks, wallets, umbrellas, headphones, and electronics. The full development and test inventories share zero SKUs, and the three original backpack pilot SKUs are excluded. Each split registers ten products and withholds five same-category products that serve as absent look-alikes. Each split has ten registered-item scenarios, five absent scenarios, and five ambiguous scenarios with two labeled relevant products. The English, Kannada-script, and mixed descriptions describe the same scenarios.
+
+The supplied photographs are resized catalog images and repository copies. `catalog.csv` records the original image identifiers and the checksums of the files used. Several referenced files live in the repository's original ABO catalog supplement. Labels were written for this evaluation. A SKU can identify a product style or variant, so this sample measures catalog retrieval with labeled look-alikes. It cannot validate ownership of identical physical items or performance on transit camera footage.
+
+Photos and catalog data © Amazon.com and licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Dataset and benchmark construction credit goes to Matthieu Guillaumin, Thomas Dideriksen, Kenan Deng, Himanshu Arora, Jasmine Collins, and Jitendra Malik. [ABO dataset and attribution](https://amazon-berkeley-objects.s3.amazonaws.com/README.md)

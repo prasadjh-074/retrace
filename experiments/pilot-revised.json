@@ -1,0 +1,311 @@
+{
+  "executed_at_utc": "2026-12-12T12:14:55.084717+00:00",
+  "stack": "Native loopback FastAPI, PostgreSQL, Redis, MinIO, pretrained inference and FAISS",
+  "docker_compose_executed": false,
+  "catalog_source": "Amazon Berkeley Objects, CC BY 4.0",
+  "ranking_configuration": "Deployment defaults",
+  "gallery": [
+    {
+      "catalog_id": "B08DTNNRPH",
+      "label": "Black school backpack"
+    },
+    {
+      "catalog_id": "B084CFV42P",
+      "label": "Gray and black camera backpack"
+    }
+  ],
+  "unregistered_control": {
+    "catalog_id": "B07TPYLKQ6",
+    "label": "Blue sports backpack"
+  },
+  "gallery_embeddings": {
+    "semantic": 2,
+    "visual": 2
+  },
+  "kannada_model_translation": "black school backpack. front several zippered pocket. lower right corner small white mark",
+  "cases": [
+    {
+      "case": "Kannada text",
+      "mode": "text only",
+      "query": "ನನ್ನ ಕಪ್ಪು ಶಾಲಾ ಬೆನ್ನುಚೀಲ ಕಳೆದುಹೋಗಿದೆ. ಮುಂದೆ ಹಲವು ಜಿಪ್ ಜೇಬುಗಳಿವೆ. ಕೆಳಗಿನ ಬಲ ಮೂಲೆಯಲ್ಲಿ ಚಿಕ್ಕ ಬಿಳಿ ಗುರುತು ಇದೆ.",
+      "expected_catalog_id": "B08DTNNRPH",
+      "correct_item_rank": 1,
+      "decision": "manual_review",
+      "candidates": [
+        {
+          "rank": 1,
+          "catalog_id": "B08DTNNRPH",
+          "label": "Black school backpack",
+          "score": 0.6403258745485462,
+          "state": "manual_review",
+          "signals": [
+            "Item description"
+          ]
+        },
+        {
+          "rank": 2,
+          "catalog_id": "B084CFV42P",
+          "label": "Gray and black camera backpack",
+          "score": 0.60909511309403,
+          "state": "manual_review",
+          "signals": [
+            "Item description"
+          ]
+        }
+      ],
+      "seconds_to_observed_result": 0.545,
+      "stored_candidate_scores": [
+        {
+          "catalog_id": "B08DTNNRPH",
+          "score": 0.6403258745485462,
+          "decision": "manual_review",
+          "features": {
+            "ocr": null,
+            "time": null,
+            "brand": null,
+            "color": null,
+            "route": null,
+            "detail": null,
+            "visual": null,
+            "category": null,
+            "material": null,
+            "clip_text": 0.2978363335132599,
+            "clip_image": null,
+            "distinctive": null,
+            "image_quality": 0.5372183680515422,
+            "decision_reason": "corroborated_text"
+          }
+        },
+        {
+          "catalog_id": "B084CFV42P",
+          "score": 0.60909511309403,
+          "decision": "manual_review",
+          "features": {
+            "ocr": null,
+            "time": null,
+            "brand": null,
+            "color": null,
+            "route": null,
+            "detail": null,
+            "visual": null,
+            "category": null,
+            "material": null,
+            "clip_text": 0.25739985704421997,
+            "clip_image": null,
+            "distinctive": null,
+            "image_quality": 0.37383732795707064,
+            "decision_reason": "corroborated_text"
+          }
+        }
+      ]
+    },
+    {
+      "case": "English text control",
+      "mode": "text only",
+      "query": "I lost my black school backpack. It has several zippered pockets on the front and a small white mark in the lower right corner.",
+      "expected_catalog_id": "B08DTNNRPH",
+      "correct_item_rank": 1,
+      "decision": "manual_review",
+      "candidates": [
+        {
+          "rank": 1,
+          "catalog_id": "B08DTNNRPH",
+          "label": "Black school backpack",
+          "score": 0.6404292977771768,
+          "state": "manual_review",
+          "signals": [
+            "Item description"
+          ]
+        }
+      ],
+      "seconds_to_observed_result": 0.546,
+      "stored_candidate_scores": [
+        {
+          "catalog_id": "B08DTNNRPH",
+          "score": 0.6404292977771768,
+          "decision": "manual_review",
+          "features": {
+            "ocr": null,
+            "time": null,
+            "brand": null,
+            "color": null,
+            "route": null,
+            "detail": null,
+            "visual": null,
+            "category": null,
+            "material": null,
+            "clip_text": 0.29806041717529297,
+            "clip_image": null,
+            "distinctive": null,
+            "image_quality": 0.5372183680515422,
+            "decision_reason": "corroborated_text"
+          }
+        },
+        {
+          "catalog_id": "B084CFV42P",
+          "score": 0.6011417443935624,
+          "decision": "no_reliable_match",
+          "features": {
+            "ocr": null,
+            "time": null,
+            "brand": null,
+            "color": null,
+            "route": null,
+            "detail": null,
+            "visual": null,
+            "category": null,
+            "material": null,
+            "clip_text": 0.2401675581932068,
+            "clip_image": null,
+            "distinctive": null,
+            "image_quality": 0.37383732795707064,
+            "decision_reason": "weak_retrieval_evidence"
+          }
+        }
+      ]
+    },
+    {
+      "case": "Absent blue backpack",
+      "mode": "text only",
+      "query": "I lost my blue sports backpack. It has a gray elastic cord crisscrossed over the front.",
+      "expected_catalog_id": null,
+      "correct_item_rank": null,
+      "decision": "no_reliable_match",
+      "candidates": [],
+      "seconds_to_observed_result": 0.557,
+      "stored_candidate_scores": [
+        {
+          "catalog_id": "B08DTNNRPH",
+          "score": 0.6039972241106777,
+          "decision": "no_reliable_match",
+          "features": {
+            "ocr": null,
+            "time": null,
+            "brand": null,
+            "color": null,
+            "route": null,
+            "detail": null,
+            "visual": null,
+            "category": null,
+            "material": null,
+            "clip_text": 0.21912425756454468,
+            "clip_image": null,
+            "distinctive": null,
+            "image_quality": 0.5372183680515422,
+            "decision_reason": "weak_retrieval_evidence"
+          }
+        },
+        {
+          "catalog_id": "B084CFV42P",
+          "score": 0.5839998634961872,
+          "decision": "no_reliable_match",
+          "features": {
+            "ocr": null,
+            "time": null,
+            "brand": null,
+            "color": null,
+            "route": null,
+            "detail": null,
+            "visual": null,
+            "category": null,
+            "material": null,
+            "clip_text": 0.20302681624889374,
+            "clip_image": null,
+            "distinctive": null,
+            "image_quality": 0.37383732795707064,
+            "decision_reason": "weak_retrieval_evidence"
+          }
+        }
+      ]
+    },
+    {
+      "case": "Kannada with held-out detail photo",
+      "mode": "text and photo",
+      "query": "ನನ್ನ ಕಪ್ಪು ಶಾಲಾ ಬೆನ್ನುಚೀಲ ಕಳೆದುಹೋಗಿದೆ. ಮುಂದೆ ಹಲವು ಜಿಪ್ ಜೇಬುಗಳಿವೆ. ಕೆಳಗಿನ ಬಲ ಮೂಲೆಯಲ್ಲಿ ಚಿಕ್ಕ ಬಿಳಿ ಗುರುತು ಇದೆ.",
+      "expected_catalog_id": "B08DTNNRPH",
+      "correct_item_rank": 1,
+      "decision": "manual_review",
+      "candidates": [
+        {
+          "rank": 1,
+          "catalog_id": "B08DTNNRPH",
+          "label": "Black school backpack",
+          "score": 0.7952592438881548,
+          "state": "manual_review",
+          "signals": [
+            "Visual details",
+            "Reference photo",
+            "Item description"
+          ]
+        },
+        {
+          "rank": 2,
+          "catalog_id": "B084CFV42P",
+          "label": "Gray and black camera backpack",
+          "score": 0.7787661904099347,
+          "state": "manual_review",
+          "signals": [
+            "Visual details",
+            "Reference photo",
+            "Item description"
+          ]
+        }
+      ],
+      "seconds_to_observed_result": 0.558,
+      "stored_candidate_scores": [
+        {
+          "catalog_id": "B08DTNNRPH",
+          "score": 0.7952592438881548,
+          "decision": "manual_review",
+          "features": {
+            "ocr": null,
+            "time": null,
+            "brand": null,
+            "color": 0.3333333333333333,
+            "route": null,
+            "detail": null,
+            "visual": 0.7833757400512695,
+            "category": 1.0,
+            "material": null,
+            "clip_text": 0.2978363335132599,
+            "clip_image": 0.6782345771789551,
+            "distinctive": null,
+            "image_quality": 0.5933577118455458,
+            "decision_reason": "photo_evidence"
+          }
+        },
+        {
+          "catalog_id": "B084CFV42P",
+          "score": 0.7787661904099347,
+          "decision": "manual_review",
+          "features": {
+            "ocr": null,
+            "time": null,
+            "brand": null,
+            "color": 0.25,
+            "route": null,
+            "detail": null,
+            "visual": 0.8125944137573242,
+            "category": 1.0,
+            "material": null,
+            "clip_text": 0.25739985704421997,
+            "clip_image": 0.594697117805481,
+            "distinctive": null,
+            "image_quality": 0.5116671917983099,
+            "decision_reason": "photo_evidence"
+          }
+        }
+      ]
+    }
+  ],
+  "absence_rejected": true,
+  "staff_workflow": {
+    "private_evidence_access": "passenger blocked, operator allowed",
+    "release_before_approval": "blocked",
+    "review": "approved",
+    "mock_handover": "released",
+    "inventory_state": "collected",
+    "released_item_visible_in_search": false,
+    "in_app_release_notification": true
+  }
+}

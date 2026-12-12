@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "kind": "systems",
+  "dataset": "synthetic vectors",
+  "workload": "clustered",
+  "seed": 470,
+  "threads": 4,
+  "created_at": "2026-12-12T05:58:20.097933+00:00",
+  "machine": {
+    "os": "macOS-26.2-arm64-arm-64bit",
+    "processor": "arm64",
+    "ram_bytes": 17179869184,
+    "faiss": "1.12.0"
+  },
+  "results": [
+    {
+      "records": 1000000,
+      "algorithm": "flat",
+      "parameters": {},
+      "dimension": 512,
+      "queries": 100,
+      "training_seconds": 0.0,
+      "construction_seconds": 2.132606167055201,
+      "insertions_per_second": 269269.6048514477,
+      "queries_per_second": 22.02244177068304,
+      "latency_ms": {
+        "p50": 44.70112550188787,
+        "p95": 49.684434762457386,
+        "p99": 52.42781625362113
+      },
+      "ann_recall_at_10": 1.0,
+      "serialized_bytes": 2056000090,
+      "rss_before_bytes": 43171840,
+      "rss_after_insertion_bytes": 4640718848,
+      "process_peak_rss_bytes": 5497864192,
+      "reload_seconds": 1.441661374992691,
+      "reload_preserved_first_query": true,
+      "exact_refinement": null,
+      "compression_vs_exact": 1.0
+    },
+    {
+      "records": 1000000,
+      "algorithm": "ivfpq",
+      "parameters": {
+        "nlist": 1000,
+        "subquantizers": 64,
+        "bits": 8,
+        "nprobe": 100,
+        "training_size": 39000
+      },
+      "dimension": 512,
+      "queries": 100,
+      "training_seconds": 2.1562387089943513,
+      "construction_seconds": 30.26437712594634,
+      "insertions_per_second": 40091.408416464656,
+      "queries_per_second": 601.2912728308631,
+      "latency_ms": {
+        "p50": 1.6469580004923046,
+        "p95": 1.8514895782573149,
+        "p99": 1.9567045709118251
+      },
+      "ann_recall_at_10": 0.10200000000000001,
+      "serialized_bytes": 74580468,
+      "rss_before_bytes": 42991616,
+      "rss_after_insertion_bytes": 2260762624,
+      "process_peak_rss_bytes": 2274246656,
+      "reload_seconds": 0.05112120899138972,
+      "reload_preserved_first_query": true,
+      "exact_refinement": {
+        "shortlist": 800,
+        "latency_ms": {
+          "p50": 2.129458007402718,
+          "p95": 2.4802267260383783,
+          "p99": 6.153928803978495
+        },
+        "recall_at_10": 0.982,
+        "float_store_bytes": 2048000000,
+        "float_store": "memory-mapped full embeddings"
+      },
+      "compression_vs_exact": 27.567540740023247
+    }
+  ],
+  "complete": true
+}

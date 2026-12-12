@@ -1,0 +1,101 @@
+id,category,color,group,description
+1,box,yellow,medicinebox,A flat yellow box with bold red letters
+2,fruit,green,produce,A round green fruit with a small brown stem
+3,toy,yellow,tank,A bright yellow toy tank with a short barrel
+4,fruit,red,produce,A red tomato with a pointed green stem
+5,bottle,white,rolaids,A small white Rolaids bottle with green lid and label
+6,toy,yellow,sportscar,A yellow-green toy sports car with red decals and a black roof
+7,can,green,drinkcan,A tall green Arizona iced tea can with colored geometric print
+8,toy,green,sportscar,A lime green toy racer covered with black and yellow markings
+9,bottle,white,deodorant,A white Oral-B Glide dispenser with a blue label
+10,mug,white,printmug,A white handled cup with red and green bands around the rim
+11,mug,brown,plainmug,A small tan handled cup with a rough surface
+12,wood,brown,shapedwood,An unfinished wooden piece shaped like a mushroom
+13,bottle,blue,lotion,A flat translucent blue Cetaphil bottle with white cap
+14,toy,white,figurine,A white lucky cat figure with red ears and a gold bell
+15,toy,orange,sportscar,An orange toy sports car with black windows and a side decal
+16,mug,white,printmug,A floral white cup with a rose pink interior and a white handle
+17,toy,yellow,figurine,A yellow cat figure with blue eyes and a blue bow
+18,mug,gray,plainmug,A tall pale ceramic cup with dark calligraphy on the side
+19,toy,red,toytruck,A bright red toy rescue truck with blue windows and silver wheels
+20,toy,orange,figurine,A small peach-colored bust with dark pink glasses
+21,wood,brown,utensil,A wooden citrus reamer with a tapered ridged end
+22,bottle,white,deodorant,A white Soft and Dri deodorant with fine red lettering
+23,toy,red,sportscar,A bright red miniature sports car with dark windows
+24,bottle,white,rolaids,A white Rolaids bottle with an orange cap and orange label
+25,bowl,pink,pottery,A wide pink unglazed pottery bowl
+26,can,green,herbcan,A short dark green Herbox chicken container with a cream lid
+27,toy,green,sportscar,A small bright green car with red markings
+28,toy,green,figurine,A glossy green frog figurine
+29,can,green,catcan,A short Fancy Feast tin with green label and gold lid
+30,pottery,white,pottery,A cream bulbous vase with a brown picture on the side
+31,box,white,medicinebox,A white and red Tylenol carton with text across the front
+32,can,pink,catcan,A short Fancy Feast tin with pink label and gold lid
+33,bottle,white,lotion,A white Elmer's glue bottle with a pointed orange tip
+34,toy,green,plastic,A glossy green round disc with a dark graphic
+35,plate,white,ceramic,A shallow white plate with thin red and gray rings
+36,plastic,blue,plastic,A flat blue plastic part with an upright curved handle
+37,toy,gray,plastic,A model landscape with small white structures and a mottled base
+38,toy,red,tank,A bright red miniature tank with a short barrel
+39,box,red,spice,A squat ground cinnamon container with red label and white lid
+40,electronics,white,plastic,A flat round white and green plastic device with a hole in the top
+41,wood,brown,shapedwood,A small unfinished wooden base with an upright grooved cylinder
+42,toy,blue,tank,A blue toy tank with an oval base and visible turret
+43,mug,green,printmug,A bright green mug with a watermelon illustration and green handle
+44,wood,brown,utensil,A pale wooden scoop with a long narrow handle
+45,mug,white,printmug,A white mug with a red apple illustration and black writing
+46,box,red,medicinebox,A red and white rectangular carton with a barcode on the side
+47,toy,red,ring,A wide shiny red plastic ring
+48,toy,white,figurine,A white miniature pig with red heart and New York lettering
+49,can,green,drinkcan,A green Canada Dry can with a silver top
+50,bottle,white,lotion,A cream rounded bottle with a dark blue ball-shaped cap
+51,wood,brown,shapedwood,A block of unfinished wood cut into the outline of a little house
+52,toy,orange,figurine,A bright orange mouse figure wearing a green collar
+53,food,brown,food,A model sandwich with light bread and layers of green and brown filling
+54,box,yellow,medicinebox,A bright yellow Advil carton with large dark letters
+55,bottle,white,lotion,A rectangular Vaseline jar with a white lid and blue logo
+56,bowl,pink,pottery,A small round pink vessel with a narrow circular opening
+57,electronics,white,appliance,A white electrical plug adapter with metal pins
+58,pottery,white,pottery,A small cream vase with brown flowers and a flared top
+59,mug,orange,printmug,An orange handled mug with a large green and yellow flower
+60,electronics,brown,appliance,A beige corded phone with a dark push-button keypad
+61,bottle,red,deodorant,A red oval bottle with a white ribbed cap and a white emblem
+62,can,red,drinkcan,A red Coca-Cola can with white script
+63,fruit,red,produce,A shiny red bell pepper with a green top
+64,bottle,white,lotion,A white baby powder bottle with blue writing and a white cap
+65,box,white,medicinebox,A white plastic first-aid box with a blue stripe
+66,pottery,white,pottery,A squat white ceramic vessel with a wide top and a side opening
+67,box,white,gum,A slim white packet with a line of red and green lettering
+68,tool,white,appliance,A small light gray stapler with a dark base
+69,toy,white,sportscar,A white model race car with red and black graphics
+70,plastic,yellow,tub,A round bright yellow tub with a pale lid
+71,can,red,herbcan,A short red Herbox beef container with a cream lid
+72,can,white,firstaid,A squat first-aid tin with a white lid and red and blue print
+73,food,brown,food,A model burger with a rounded bun and a brown filling
+74,toy,yellow,figurine,A yellow rubber duck with an orange beak
+75,fruit,red,produce,A red strawberry model with pale spots and green leaves
+76,toy,orange,sportscar,An orange-red toy sports car with a yellow side stripe
+77,wood,brown,shapedwood,A rectangular wood block with a tall wooden peg at one end
+78,toy,green,tank,A green plastic toy tank with a layered turret
+79,box,yellow,medicinebox,A narrow bright yellow Anacin carton
+80,wood,brown,shapedwood,A wedge-shaped wood piece with a slanted cylinder
+81,mug,black,printmug,A dark mug with a floral pattern and cream handle
+82,fruit,green,produce,A shiny green bell pepper
+83,fruit,yellow,produce,A yellow pear with a broad bottom and narrow top
+84,box,yellow,gum,A slim yellow Juicy Fruit gum packet
+85,plastic,white,plastic,A low white U-shaped plastic stand with a curved opening
+86,pottery,pink,pottery,A pink ribbed vase with a dark green flared neck
+87,can,white,firstaid,A white round first-aid tin with red and blue graphics
+88,bottle,blue,deodorant,A small blue Scope bottle with a broad blue cap
+89,mug,white,plainmug,A white footed cup with a curved handle and gold trim
+90,box,red,spice,A red-capped Old Spice container with a white ship emblem
+91,toy,yellow,sportscar,A yellow toy convertible with a bright pink interior
+92,bottle,green,lotion,A small dark green bottle with a white ribbed cap
+93,can,red,drinkcan,A red-orange Slice can with large diagonal lettering
+94,toy,blue,ring,A glossy cobalt blue plastic ring
+95,plastic,red,tub,A red round storage tub with a translucent pink lid
+96,box,blue,medicinebox,A rectangular blue and white carton with dark print along one edge
+97,pottery,white,ceramic,A small plain white pitcher with a curved handle and pouring lip
+98,box,green,gum,A slim bright green gum packet with bold black lettering
+99,can,yellow,drinkcan,A yellow novelty can with a black radiation symbol and lettering
+100,toy,orange,toytruck,An orange miniature utility truck with dark wheels

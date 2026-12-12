@@ -1,0 +1,126 @@
+name: retrace
+x-app: &app
+  build: .
+  image: retrace-local:0.1.0
+  profiles: ["app"]
+  env_file: .env
+  environment:
+    RETRACE_DATABASE_URL: postgresql://retrace:${POSTGRES_PASSWORD:?Run retrace init-env}@postgres:5432/retrace
+    RETRACE_REDIS_URL: redis://redis:6379/0
+    RETRACE_S3_ENDPOINT: http://minio:9000
+    RETRACE_DEVICE: cpu
+    RETRACE_METRICS_BIND: 0.0.0.0
+  volumes:
+    - index-data:/app/runtime/indexes
+    - model-cache:/home/retrace/.cache/huggingface
+    - ./experiments:/app/experiments:ro
+
+services:
+  postgres:
+    image: postgres:18.1-alpine
+    environment:
+      POSTGRES_USER: retrace
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Run retrace init-env}
+      POSTGRES_DB: retrace
+    ports: ["127.0.0.1:5432:5432"]
+    volumes: [postgres-data:/var/lib/postgresql]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U retrace -d retrace"]
+      interval: 4s
+      timeout: 3s
+      retries: 20
+
+  redis:
+    image: redis:7.4.7-alpine
+    command: ["redis-server", "--appendonly", "yes"]
+    ports: ["127.0.0.1:6379:6379"]
+    volumes: [redis-data:/data]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 4s
+      timeout: 3s
+      retries: 10
+
+  minio:
+    image: retrace-minio:2025-10-15
+    build:
+      context: .
+      dockerfile: infra/minio.Dockerfile
+    environment:
+      MINIO_ROOT_USER: ${RETRACE_S3_ACCESS_KEY:?Run retrace init-env}
+      MINIO_ROOT_PASSWORD: ${RETRACE_S3_SECRET_KEY:?Run retrace init-env}
+      MINIO_BROWSER: "off"
+    ports: ["127.0.0.1:9000:9000"]
+    volumes: [objects-data:/data]
+    healthcheck:
+      test: ["CMD", "curl", "--fail", "http://127.0.0.1:9000/minio/health/live"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  init:
+    <<: *app
+    command: ["sh", "-c", "retrace migrate && retrace storage-init"]
+    depends_on:
+      postgres: { condition: service_healthy }
+      minio: { condition: service_healthy }
+
+  api:
+    <<: *app
+    command: ["uvicorn", "retrace.api:create_app", "--factory", "--host", "0.0.0.0", "--port", "8000",
+      "--forwarded-allow-ips", "172.16.0.0/12,192.168.0.0/16", "--no-access-log"]
+    depends_on:
+      init: { condition: service_completed_successfully }
+    ports: ["127.0.0.1:8000:8000"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/readyz', timeout=4)"]
+      interval: 8s
+      timeout: 6s
+      retries: 10
+    restart: unless-stopped
+
+  worker:
+    <<: *app
+    command: ["retrace", "worker"]
+    depends_on:
+      init: { condition: service_completed_successfully }
+      redis: { condition: service_healthy }
+    restart: unless-stopped
+    ports: ["127.0.0.1:9101:9101"]
+
+  frontend:
+    profiles: ["app"]
+    build: ./frontend
+    ports: ["127.0.0.1:8080:80"]
+    depends_on:
+      api: { condition: service_healthy }
+
+  prometheus:
+    image: prom/prometheus:v3.5.1
+    profiles: ["observability"]
+    ports: ["127.0.0.1:9090:9090"]
+    volumes:
+      - ./infra/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - prometheus-data:/prometheus
+
+  grafana:
+    image: grafana/grafana:12.3.6
+    profiles: ["observability"]
+    depends_on: [prometheus]
+    environment:
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_ADMIN_PASSWORD:?Run retrace init-env}
+      GF_AUTH_ANONYMOUS_ENABLED: "false"
+    ports: ["127.0.0.1:3000:3000"]
+    volumes:
+      - ./infra/grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./infra/grafana/dashboards:/var/lib/grafana/dashboards:ro
+      - grafana-data:/var/lib/grafana
+
+volumes:
+  postgres-data:
+  redis-data:
+  objects-data:
+  index-data:
+  model-cache:
+  prometheus-data:
+  grafana-data:

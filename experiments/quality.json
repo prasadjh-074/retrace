@@ -1,0 +1,842 @@
+{
+  "schema": 1,
+  "kind": "retrieval_quality",
+  "dataset": "COIL-100 controlled real photographs",
+  "context": "simulated times and a schematic station graph",
+  "generated_at": "2026-12-12T06:05:58.065207+00:00",
+  "identity_count": 100,
+  "photo_count": 400,
+  "partitions": {
+    "train": {
+      "identities": 62,
+      "present": 50
+    },
+    "validation": {
+      "identities": 19,
+      "present": 15
+    },
+    "test": {
+      "identities": 19,
+      "present": 15
+    }
+  },
+  "split_ids": {
+    "train": [
+      "coil-1",
+      "coil-11",
+      "coil-12",
+      "coil-13",
+      "coil-15",
+      "coil-18",
+      "coil-2",
+      "coil-23",
+      "coil-25",
+      "coil-27",
+      "coil-30",
+      "coil-31",
+      "coil-33",
+      "coil-34",
+      "coil-35",
+      "coil-36",
+      "coil-37",
+      "coil-39",
+      "coil-4",
+      "coil-40",
+      "coil-41",
+      "coil-46",
+      "coil-50",
+      "coil-51",
+      "coil-53",
+      "coil-54",
+      "coil-55",
+      "coil-56",
+      "coil-57",
+      "coil-58",
+      "coil-6",
+      "coil-60",
+      "coil-63",
+      "coil-64",
+      "coil-65",
+      "coil-66",
+      "coil-67",
+      "coil-68",
+      "coil-69",
+      "coil-70",
+      "coil-72",
+      "coil-73",
+      "coil-75",
+      "coil-76",
+      "coil-77",
+      "coil-79",
+      "coil-8",
+      "coil-80",
+      "coil-82",
+      "coil-83",
+      "coil-84",
+      "coil-85",
+      "coil-86",
+      "coil-87",
+      "coil-89",
+      "coil-90",
+      "coil-91",
+      "coil-92",
+      "coil-95",
+      "coil-96",
+      "coil-97",
+      "coil-98"
+    ],
+    "validation": [
+      "coil-100",
+      "coil-19",
+      "coil-21",
+      "coil-22",
+      "coil-24",
+      "coil-26",
+      "coil-29",
+      "coil-32",
+      "coil-44",
+      "coil-49",
+      "coil-5",
+      "coil-61",
+      "coil-62",
+      "coil-7",
+      "coil-71",
+      "coil-88",
+      "coil-9",
+      "coil-93",
+      "coil-99"
+    ],
+    "test": [
+      "coil-10",
+      "coil-14",
+      "coil-16",
+      "coil-17",
+      "coil-20",
+      "coil-28",
+      "coil-3",
+      "coil-38",
+      "coil-42",
+      "coil-43",
+      "coil-45",
+      "coil-47",
+      "coil-48",
+      "coil-52",
+      "coil-59",
+      "coil-74",
+      "coil-78",
+      "coil-81",
+      "coil-94"
+    ]
+  },
+  "candidate_limit_per_channel": 12,
+  "device": "mps",
+  "model_versions": {
+    "semantic": [
+      "openclip-vit-b32:1a25a446712ba5ee05982a381eed697ef9b435cf",
+      512
+    ],
+    "visual": [
+      "dinov2-vits14:ed25f3a31f01632728cabb09d1542f84ab7b0056",
+      384
+    ],
+    "translation": "848eae0c1676cfce9bb791c200e8228e5a6396ff"
+  },
+  "runtime_seconds": 38.47128195798723,
+  "results": {
+    "semantic": {
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "queries": 38,
+      "gallery_present_queries": 30,
+      "hard_queries": 24,
+      "candidate_recall": 1.0,
+      "mrr": 1.0,
+      "map": 1.0,
+      "ndcg_at_10": 1.0,
+      "false_match_rate": 0.21052631578947367,
+      "acceptance_rate": 1.0,
+      "no_match_rejection": 0.0,
+      "no_match_queries": 8
+    },
+    "visual": {
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "queries": 38,
+      "gallery_present_queries": 30,
+      "hard_queries": 24,
+      "candidate_recall": 1.0,
+      "mrr": 1.0,
+      "map": 1.0,
+      "ndcg_at_10": 1.0,
+      "false_match_rate": 0.21052631578947367,
+      "acceptance_rate": 1.0,
+      "no_match_rejection": 0.0,
+      "no_match_queries": 8
+    },
+    "multimodal": {
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "queries": 38,
+      "gallery_present_queries": 30,
+      "hard_queries": 24,
+      "candidate_recall": 1.0,
+      "mrr": 1.0,
+      "map": 1.0,
+      "ndcg_at_10": 1.0,
+      "false_match_rate": 0.21052631578947367,
+      "acceptance_rate": 1.0,
+      "no_match_rejection": 0.0,
+      "no_match_queries": 8
+    },
+    "context": {
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "queries": 38,
+      "gallery_present_queries": 30,
+      "hard_queries": 24,
+      "candidate_recall": 1.0,
+      "mrr": 1.0,
+      "map": 1.0,
+      "ndcg_at_10": 1.0,
+      "false_match_rate": 0.21052631578947367,
+      "acceptance_rate": 1.0,
+      "no_match_rejection": 0.0,
+      "no_match_queries": 8
+    },
+    "lambdarank_calibrated": {
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "queries": 38,
+      "gallery_present_queries": 30,
+      "hard_queries": 24,
+      "candidate_recall": 1.0,
+      "mrr": 1.0,
+      "map": 1.0,
+      "ndcg_at_10": 1.0,
+      "false_match_rate": 0.0,
+      "acceptance_rate": 0.7894736842105263,
+      "no_match_rejection": 1.0,
+      "no_match_queries": 8,
+      "brier": 0.0013175356114998838,
+      "ece": 0.01368876960790375,
+      "reliability": [
+        {
+          "lower": 0.0,
+          "mean_prediction": 0.02817087799138553,
+          "observed_fraction": 0.0,
+          "count": 7
+        },
+        {
+          "lower": 0.2,
+          "mean_prediction": 0.20041444957688315,
+          "observed_fraction": 0.0,
+          "count": 1
+        },
+        {
+          "lower": 0.9,
+          "mean_prediction": 0.995914578347208,
+          "observed_fraction": 1.0,
+          "count": 30
+        }
+      ],
+      "threshold_precision": [
+        {
+          "threshold": 0.25,
+          "precision": 1.0,
+          "accepted": 30
+        },
+        {
+          "threshold": 0.45,
+          "precision": 1.0,
+          "accepted": 30
+        },
+        {
+          "threshold": 0.65,
+          "precision": 1.0,
+          "accepted": 30
+        },
+        {
+          "threshold": 0.8,
+          "precision": 1.0,
+          "accepted": 30
+        },
+        {
+          "threshold": 0.9,
+          "precision": 1.0,
+          "accepted": 30
+        }
+      ]
+    }
+  },
+  "hard_negatives": {
+    "semantic": {
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "queries": 24,
+      "gallery_present_queries": 20,
+      "hard_queries": 24,
+      "candidate_recall": 1.0,
+      "mrr": 1.0,
+      "map": 1.0,
+      "ndcg_at_10": 1.0,
+      "false_match_rate": 0.16666666666666666,
+      "acceptance_rate": 1.0,
+      "no_match_rejection": 0.0,
+      "no_match_queries": 4
+    },
+    "visual": {
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "queries": 24,
+      "gallery_present_queries": 20,
+      "hard_queries": 24,
+      "candidate_recall": 1.0,
+      "mrr": 1.0,
+      "map": 1.0,
+      "ndcg_at_10": 1.0,
+      "false_match_rate": 0.16666666666666666,
+      "acceptance_rate": 1.0,
+      "no_match_rejection": 0.0,
+      "no_match_queries": 4
+    },
+    "multimodal": {
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "queries": 24,
+      "gallery_present_queries": 20,
+      "hard_queries": 24,
+      "candidate_recall": 1.0,
+      "mrr": 1.0,
+      "map": 1.0,
+      "ndcg_at_10": 1.0,
+      "false_match_rate": 0.16666666666666666,
+      "acceptance_rate": 1.0,
+      "no_match_rejection": 0.0,
+      "no_match_queries": 4
+    },
+    "context": {
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "queries": 24,
+      "gallery_present_queries": 20,
+      "hard_queries": 24,
+      "candidate_recall": 1.0,
+      "mrr": 1.0,
+      "map": 1.0,
+      "ndcg_at_10": 1.0,
+      "false_match_rate": 0.16666666666666666,
+      "acceptance_rate": 1.0,
+      "no_match_rejection": 0.0,
+      "no_match_queries": 4
+    },
+    "lambdarank_calibrated": {
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "queries": 24,
+      "gallery_present_queries": 20,
+      "hard_queries": 24,
+      "candidate_recall": 1.0,
+      "mrr": 1.0,
+      "map": 1.0,
+      "ndcg_at_10": 1.0,
+      "false_match_rate": 0.0,
+      "acceptance_rate": 0.8333333333333334,
+      "no_match_rejection": 1.0,
+      "no_match_queries": 4,
+      "brier": 0.0020482458356487643,
+      "ece": 0.01888270463170527,
+      "reliability": [
+        {
+          "lower": 0.0,
+          "mean_prediction": 0.04572166928011775,
+          "observed_fraction": 0.0,
+          "count": 3
+        },
+        {
+          "lower": 0.2,
+          "mean_prediction": 0.20041444957688315,
+          "observed_fraction": 0.0,
+          "count": 1
+        },
+        {
+          "lower": 0.9,
+          "mean_prediction": 0.9942197273128155,
+          "observed_fraction": 1.0,
+          "count": 20
+        }
+      ],
+      "threshold_precision": [
+        {
+          "threshold": 0.25,
+          "precision": 1.0,
+          "accepted": 20
+        },
+        {
+          "threshold": 0.45,
+          "precision": 1.0,
+          "accepted": 20
+        },
+        {
+          "threshold": 0.65,
+          "precision": 1.0,
+          "accepted": 20
+        },
+        {
+          "threshold": 0.8,
+          "precision": 1.0,
+          "accepted": 20
+        },
+        {
+          "threshold": 0.9,
+          "precision": 1.0,
+          "accepted": 20
+        }
+      ]
+    }
+  },
+  "ablation": {
+    "route_and_time": {
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "queries": 38,
+      "gallery_present_queries": 30,
+      "hard_queries": 24,
+      "candidate_recall": 1.0,
+      "mrr": 1.0,
+      "map": 1.0,
+      "ndcg_at_10": 1.0,
+      "false_match_rate": 0.21052631578947367,
+      "acceptance_rate": 1.0,
+      "no_match_rejection": 0.0,
+      "no_match_queries": 8
+    },
+    "visual_details": {
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "queries": 38,
+      "gallery_present_queries": 30,
+      "hard_queries": 24,
+      "candidate_recall": 1.0,
+      "mrr": 1.0,
+      "map": 1.0,
+      "ndcg_at_10": 1.0,
+      "false_match_rate": 0.21052631578947367,
+      "acceptance_rate": 1.0,
+      "no_match_rejection": 0.0,
+      "no_match_queries": 8
+    },
+    "semantic": {
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "queries": 38,
+      "gallery_present_queries": 30,
+      "hard_queries": 24,
+      "candidate_recall": 1.0,
+      "mrr": 1.0,
+      "map": 1.0,
+      "ndcg_at_10": 1.0,
+      "false_match_rate": 0.21052631578947367,
+      "acceptance_rate": 1.0,
+      "no_match_rejection": 0.0,
+      "no_match_queries": 8
+    },
+    "attributes": {
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "queries": 38,
+      "gallery_present_queries": 30,
+      "hard_queries": 24,
+      "candidate_recall": 1.0,
+      "mrr": 1.0,
+      "map": 1.0,
+      "ndcg_at_10": 1.0,
+      "false_match_rate": 0.21052631578947367,
+      "acceptance_rate": 1.0,
+      "no_match_rejection": 0.0,
+      "no_match_queries": 8
+    },
+    "image_quality": {
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "queries": 38,
+      "gallery_present_queries": 30,
+      "hard_queries": 24,
+      "candidate_recall": 1.0,
+      "mrr": 1.0,
+      "map": 1.0,
+      "ndcg_at_10": 1.0,
+      "false_match_rate": 0.21052631578947367,
+      "acceptance_rate": 1.0,
+      "no_match_rejection": 0.0,
+      "no_match_queries": 8
+    }
+  },
+  "language": {
+    "en_original": {
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "queries": 12,
+      "gallery_present_queries": 9,
+      "hard_queries": 9,
+      "candidate_recall": 1.0,
+      "mrr": 1.0,
+      "map": 1.0,
+      "ndcg_at_10": 1.0,
+      "false_match_rate": 0.25,
+      "acceptance_rate": 1.0,
+      "no_match_rejection": 0.0,
+      "no_match_queries": 3
+    },
+    "kn_original": {
+      "recall_at_1": 0.0,
+      "recall_at_5": 0.3333333333333333,
+      "recall_at_10": 0.6666666666666666,
+      "queries": 12,
+      "gallery_present_queries": 9,
+      "hard_queries": 9,
+      "candidate_recall": 0.7777777777777778,
+      "mrr": 0.1710357543690877,
+      "map": 0.1710357543690877,
+      "ndcg_at_10": 0.27744440403401627,
+      "false_match_rate": 1.0,
+      "acceptance_rate": 1.0,
+      "no_match_rejection": 0.0,
+      "no_match_queries": 3
+    },
+    "kn_translated": {
+      "recall_at_1": 0.2222222222222222,
+      "recall_at_5": 0.6666666666666666,
+      "recall_at_10": 0.7777777777777778,
+      "queries": 12,
+      "gallery_present_queries": 9,
+      "hard_queries": 9,
+      "candidate_recall": 0.7777777777777778,
+      "mrr": 0.37592592592592594,
+      "map": 0.37592592592592594,
+      "ndcg_at_10": 0.4708359939108089,
+      "false_match_rate": 0.75,
+      "acceptance_rate": 0.9166666666666666,
+      "no_match_rejection": 0.0,
+      "no_match_queries": 3
+    },
+    "mixed_original": {
+      "recall_at_1": 0.4444444444444444,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "queries": 12,
+      "gallery_present_queries": 9,
+      "hard_queries": 9,
+      "candidate_recall": 1.0,
+      "mrr": 0.6888888888888889,
+      "map": 0.6888888888888889,
+      "ndcg_at_10": 0.7678413135022635,
+      "false_match_rate": 0.6666666666666666,
+      "acceptance_rate": 1.0,
+      "no_match_rejection": 0.0,
+      "no_match_queries": 3
+    },
+    "mixed_translated": {
+      "recall_at_1": 0.5555555555555556,
+      "recall_at_5": 0.7777777777777778,
+      "recall_at_10": 0.7777777777777778,
+      "queries": 12,
+      "gallery_present_queries": 9,
+      "hard_queries": 9,
+      "candidate_recall": 0.8888888888888888,
+      "mrr": 0.6481481481481481,
+      "map": 0.6481481481481481,
+      "ndcg_at_10": 0.6735118124049834,
+      "false_match_rate": 0.5,
+      "acceptance_rate": 0.9166666666666666,
+      "no_match_rejection": 0.0,
+      "no_match_queries": 3
+    }
+  },
+  "translation_examples": [
+    {
+      "language": "kn",
+      "source": "\u0c95\u0cc6\u0c82\u0caa\u0cc1 \u0cae\u0ca4\u0ccd\u0ca4\u0cc1 \u0cb9\u0cb8\u0cbf\u0cb0\u0cc1 \u0caa\u0c9f\u0ccd\u0c9f\u0cbf\u0c97\u0cb3\u0cbf\u0cb0\u0cc1\u0cb5 \u0cac\u0cbf\u0cb3\u0cbf \u0c95\u0caa\u0ccd",
+      "translation": "White cap with red and red bars"
+    },
+    {
+      "language": "kn",
+      "source": "\u0c95\u0cc6\u0c82\u0caa\u0cc1 \u0c95\u0cbf\u0cb5\u0cbf\u0c97\u0cb3\u0cbf\u0cb0\u0cc1\u0cb5 \u0cac\u0cbf\u0cb3\u0cbf \u0cac\u0cc6\u0c95\u0ccd\u0c95\u0cbf\u0ca8 \u0c97\u0cca\u0c82\u0cac\u0cc6",
+      "translation": "White gold ring with red ears"
+    },
+    {
+      "language": "kn",
+      "source": "\u0c97\u0cc1\u0cb2\u0cbe\u0cac\u0cbf \u0cac\u0ca3\u0ccd\u0ca3\u0ca6 \u0c92\u0cb3\u0cad\u0cbe\u0c97 \u0cae\u0ca4\u0ccd\u0ca4\u0cc1 \u0cb9\u0cc2\u0cb5\u0cbf\u0ca8 \u0c9a\u0cbf\u0ca4\u0ccd\u0cb0\u0cb5\u0cbf\u0cb0\u0cc1\u0cb5 \u0c95\u0caa\u0ccd",
+      "translation": "The contents of the tooltip for this widget"
+    },
+    {
+      "language": "kn",
+      "source": "\u0ca8\u0cc0\u0cb2\u0cbf \u0cac\u0ca3\u0ccd\u0ca3\u0ca6 \u0cb8\u0ca3\u0ccd\u0ca3 \u0c86\u0c9f\u0cbf\u0c95\u0cc6 \u0c9f\u0ccd\u0caf\u0cbe\u0c82\u0c95\u0ccd",
+      "translation": "Light's move"
+    },
+    {
+      "language": "kn",
+      "source": "\u0c95\u0cb2\u0ccd\u0cb2\u0c82\u0c97\u0ca1\u0cbf \u0c9a\u0cbf\u0ca4\u0ccd\u0cb0\u0cb5\u0cbf\u0cb0\u0cc1\u0cb5 \u0cb9\u0cb8\u0cbf\u0cb0\u0cc1 \u0c95\u0caa\u0ccd",
+      "translation": "Green Capp with Stone Image"
+    },
+    {
+      "language": "kn",
+      "source": "\u0c95\u0cc6\u0c82\u0caa\u0cc1 \u0cb8\u0cc7\u0cac\u0cbf\u0ca8 \u0c9a\u0cbf\u0ca4\u0ccd\u0cb0\u0cb5\u0cbf\u0cb0\u0cc1\u0cb5 \u0cac\u0cbf\u0cb3\u0cbf \u0c95\u0caa\u0ccd",
+      "translation": "White bishop with red sandstorm"
+    },
+    {
+      "language": "kn",
+      "source": "\u0cb9\u0cca\u0cb3\u0cc6\u0caf\u0cc1\u0cb5 \u0c95\u0cc6\u0c82\u0caa\u0cc1 \u0caa\u0ccd\u0cb2\u0cbe\u0cb8\u0ccd\u0c9f\u0cbf\u0c95\u0ccd \u0c89\u0c82\u0c97\u0cc1\u0cb0",
+      "translation": "The red plastic needle that drops"
+    },
+    {
+      "language": "kn",
+      "source": "\u0cb9\u0cb8\u0cbf\u0cb0\u0cc1 \u0c95\u0c82\u0ca0\u0caa\u0c9f\u0ccd\u0c9f\u0cbf\u0caf\u0cbf\u0cb0\u0cc1\u0cb5 \u0c95\u0cbf\u0ca4\u0ccd\u0ca4\u0cb3\u0cc6 \u0cac\u0ca3\u0ccd\u0ca3\u0ca6 \u0c87\u0cb2\u0cbf\u0caf \u0c97\u0cca\u0c82\u0cac\u0cc6",
+      "translation": "The colour wheel of the black bar"
+    },
+    {
+      "language": "kn",
+      "source": "\u0cb9\u0cb3\u0ca6\u0cbf \u0cb9\u0cc2\u0cb5\u0cbf\u0ca8 \u0c9a\u0cbf\u0ca4\u0ccd\u0cb0\u0cb5\u0cbf\u0cb0\u0cc1\u0cb5 \u0c95\u0cbf\u0ca4\u0ccd\u0ca4\u0cb3\u0cc6 \u0cac\u0ca3\u0ccd\u0ca3\u0ca6 \u0c95\u0caa\u0ccd",
+      "translation": "Colormap of the grayscale image"
+    },
+    {
+      "language": "kn",
+      "source": "\u0c95\u0cbf\u0ca4\u0ccd\u0ca4\u0cb3\u0cc6 \u0c95\u0cca\u0c95\u0ccd\u0c95\u0cbf\u0cb0\u0cc1\u0cb5 \u0cb9\u0cb3\u0ca6\u0cbf \u0cb0\u0cac\u0ccd\u0cac\u0cb0\u0ccd \u0cac\u0cbe\u0ca4\u0cc1\u0c95\u0ccb\u0cb3\u0cbf",
+      "translation": "The old labyrinth with a layer of iron"
+    },
+    {
+      "language": "kn",
+      "source": "\u0cb9\u0cb8\u0cbf\u0cb0\u0cc1 \u0cac\u0ca3\u0ccd\u0ca3\u0ca6 \u0caa\u0ccd\u0cb2\u0cbe\u0cb8\u0ccd\u0c9f\u0cbf\u0c95\u0ccd \u0c86\u0c9f\u0cbf\u0c95\u0cc6 \u0c9f\u0ccd\u0caf\u0cbe\u0c82\u0c95\u0ccd",
+      "translation": "The blue-coloured plastic disc"
+    },
+    {
+      "language": "kn",
+      "source": "\u0ca6\u0caa\u0ccd\u0caa\u0cb5\u0cbe\u0ca6 \u0cb9\u0cca\u0cb3\u0cc6\u0caf\u0cc1\u0cb5 \u0ca8\u0cc0\u0cb2\u0cbf \u0caa\u0ccd\u0cb2\u0cbe\u0cb8\u0ccd\u0c9f\u0cbf\u0c95\u0ccd \u0c89\u0c82\u0c97\u0cc1\u0cb0",
+      "translation": "Blue plastic pellets"
+    },
+    {
+      "language": "mixed",
+      "source": "\u0cac\u0cbf\u0cb3\u0cbf mug \u0c97\u0cc6 \u0c95\u0cc6\u0c82\u0caa\u0cc1 \u0cae\u0ca4\u0ccd\u0ca4\u0cc1 \u0cb9\u0cb8\u0cbf\u0cb0\u0cc1 stripes \u0c87\u0cb5\u0cc6",
+      "translation": "White mug has red and black stripes"
+    },
+    {
+      "language": "mixed",
+      "source": "\u0cac\u0cbf\u0cb3\u0cbf cat figure \u0c97\u0cc6 \u0c95\u0cc6\u0c82\u0caa\u0cc1 \u0c95\u0cbf\u0cb5\u0cbf\u0c97\u0cb3\u0cc1 \u0c87\u0cb5\u0cc6",
+      "translation": "White cat figure has red ears"
+    },
+    {
+      "language": "mixed",
+      "source": "\u0cb9\u0cc2\u0cb5\u0cbf\u0ca8 design \u0c87\u0cb0\u0cc1\u0cb5 mug \u0c92\u0cb3\u0c97\u0cc6 \u0c97\u0cc1\u0cb2\u0cbe\u0cac\u0cbf \u0cac\u0ca3\u0ccd\u0ca3 \u0c87\u0ca6\u0cc6",
+      "translation": "Colour of the grid inside the corner of the screen"
+    },
+    {
+      "language": "mixed",
+      "source": "\u0ca8\u0cc0\u0cb2\u0cbf toy tank \u0ca8\u0cb2\u0ccd\u0cb2\u0cbf \u0c9a\u0cbf\u0c95\u0ccd\u0c95 turret \u0c87\u0ca6\u0cc6",
+      "translation": "The blue toy tank has a small turret"
+    },
+    {
+      "language": "mixed",
+      "source": "\u0cb9\u0cb8\u0cbf\u0cb0\u0cc1 mug \u0cae\u0cc7\u0cb2\u0cc6 watermelon \u0c9a\u0cbf\u0ca4\u0ccd\u0cb0 \u0c87\u0ca6\u0cc6",
+      "translation": "There's a watermelon on the green mug"
+    },
+    {
+      "language": "mixed",
+      "source": "\u0cac\u0cbf\u0cb3\u0cbf mug \u0cae\u0cc7\u0cb2\u0cc6 \u0c95\u0cc6\u0c82\u0caa\u0cc1 apple \u0c9a\u0cbf\u0ca4\u0ccd\u0cb0 \u0c87\u0ca6\u0cc6",
+      "translation": "White mug has red applet image"
+    },
+    {
+      "language": "mixed",
+      "source": "\u0ca6\u0cca\u0ca1\u0ccd\u0ca1 shiny red plastic \u0c89\u0c82\u0c97\u0cc1\u0cb0 \u0c95\u0cb3\u0cc6\u0ca6\u0cc1\u0cb9\u0ccb\u0caf\u0cbf\u0ca4\u0cc1",
+      "translation": "Big Shiny red plastic oven is gone"
+    },
+    {
+      "language": "mixed",
+      "source": "\u0c95\u0cbf\u0ca4\u0ccd\u0ca4\u0cb3\u0cc6 mouse toy \u0c97\u0cc6 green collar \u0c87\u0ca6\u0cc6",
+      "translation": "Dark must pass, Light's move"
+    },
+    {
+      "language": "mixed",
+      "source": "\u0c95\u0cbf\u0ca4\u0ccd\u0ca4\u0cb3\u0cc6 mug \u0cae\u0cc7\u0cb2\u0cc6 \u0cb9\u0cb8\u0cbf\u0cb0\u0cc1 \u0cb9\u0cb3\u0ca6\u0cbf flower \u0c87\u0ca6\u0cc6",
+      "translation": "Black on Black"
+    },
+    {
+      "language": "mixed",
+      "source": "\u0cb9\u0cb3\u0ca6\u0cbf rubber duck \u0c97\u0cc6 \u0c95\u0cbf\u0ca4\u0ccd\u0ca4\u0cb3\u0cc6 beak \u0c87\u0ca6\u0cc6",
+      "translation": "Old Rubber duck has a beak"
+    },
+    {
+      "language": "mixed",
+      "source": "\u0cb9\u0cb8\u0cbf\u0cb0\u0cc1 plastic tank \u0c95\u0cb3\u0cc6\u0ca6\u0cc1\u0cb9\u0ccb\u0caf\u0cbf\u0ca4\u0cc1",
+      "translation": "The red plastic tank is gone"
+    },
+    {
+      "language": "mixed",
+      "source": "\u0cb9\u0cca\u0cb3\u0cc6\u0caf\u0cc1\u0cb5 cobalt blue plastic ring \u0c95\u0cb3\u0cc6\u0ca6\u0cc1\u0cb9\u0ccb\u0caf\u0cbf\u0ca4\u0cc1",
+      "translation": "Cobalt blue plastic ring missing"
+    }
+  ],
+  "robustness": {
+    "held-out angle": {
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "queries": 19,
+      "gallery_present_queries": 15,
+      "hard_queries": 12,
+      "candidate_recall": 1.0,
+      "mrr": 1.0,
+      "map": 1.0,
+      "ndcg_at_10": 1.0,
+      "false_match_rate": 0.21052631578947367,
+      "acceptance_rate": 1.0,
+      "no_match_rejection": 0.0,
+      "no_match_queries": 4
+    },
+    "low light": {
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "queries": 19,
+      "gallery_present_queries": 15,
+      "hard_queries": 12,
+      "candidate_recall": 1.0,
+      "mrr": 1.0,
+      "map": 1.0,
+      "ndcg_at_10": 1.0,
+      "false_match_rate": 0.21052631578947367,
+      "acceptance_rate": 1.0,
+      "no_match_rejection": 0.0,
+      "no_match_queries": 4
+    },
+    "rotation": {
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "queries": 19,
+      "gallery_present_queries": 15,
+      "hard_queries": 12,
+      "candidate_recall": 1.0,
+      "mrr": 1.0,
+      "map": 1.0,
+      "ndcg_at_10": 1.0,
+      "false_match_rate": 0.21052631578947367,
+      "acceptance_rate": 1.0,
+      "no_match_rejection": 0.0,
+      "no_match_queries": 4
+    },
+    "occlusion": {
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "queries": 19,
+      "gallery_present_queries": 15,
+      "hard_queries": 12,
+      "candidate_recall": 1.0,
+      "mrr": 1.0,
+      "map": 1.0,
+      "ndcg_at_10": 1.0,
+      "false_match_rate": 0.21052631578947367,
+      "acceptance_rate": 1.0,
+      "no_match_rejection": 0.0,
+      "no_match_queries": 4
+    },
+    "background": {
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "queries": 19,
+      "gallery_present_queries": 15,
+      "hard_queries": 12,
+      "candidate_recall": 1.0,
+      "mrr": 1.0,
+      "map": 1.0,
+      "ndcg_at_10": 1.0,
+      "false_match_rate": 0.21052631578947367,
+      "acceptance_rate": 1.0,
+      "no_match_rejection": 0.0,
+      "no_match_queries": 4
+    },
+    "blur": {
+      "recall_at_1": 0.9333333333333333,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "queries": 19,
+      "gallery_present_queries": 15,
+      "hard_queries": 12,
+      "candidate_recall": 1.0,
+      "mrr": 0.9666666666666667,
+      "map": 0.9666666666666667,
+      "ndcg_at_10": 0.9753953169047639,
+      "false_match_rate": 0.2631578947368421,
+      "acceptance_rate": 1.0,
+      "no_match_rejection": 0.0,
+      "no_match_queries": 4
+    },
+    "compression": {
+      "recall_at_1": 0.9333333333333333,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "queries": 19,
+      "gallery_present_queries": 15,
+      "hard_queries": 12,
+      "candidate_recall": 1.0,
+      "mrr": 0.9666666666666667,
+      "map": 0.9666666666666667,
+      "ndcg_at_10": 0.9753953169047639,
+      "false_match_rate": 0.2631578947368421,
+      "acceptance_rate": 1.0,
+      "no_match_rejection": 0.0,
+      "no_match_queries": 4
+    }
+  },
+  "feature_importance_gain": {
+    "clip_image": 168.7429113574326,
+    "clip_text": 94.78989609517157,
+    "visual": 4233.7143810763955,
+    "detail": 0.0,
+    "brand": 0.0,
+    "color": 3.154900074005127,
+    "material": 0.0,
+    "distinctive": 0.0,
+    "category": 0.0,
+    "time": 382.61634515970945,
+    "route": 18.290484633296728,
+    "ocr": 0.0,
+    "image_quality": 83.14509971439838,
+    "missing_clip_image": 0.0,
+    "missing_clip_text": 0.0,
+    "missing_visual": 0.0,
+    "missing_detail": 0.0,
+    "missing_brand": 0.0,
+    "missing_color": 0.0,
+    "missing_material": 0.0,
+    "missing_distinctive": 0.0,
+    "missing_category": 0.0,
+    "missing_time": 0.0,
+    "missing_route": 0.0,
+    "missing_ocr": 0.0,
+    "missing_image_quality": 0.0
+  },
+  "failed_experiments": [],
+  "method": {
+    "ocr": true,
+    "capture_conditions": "controlled turntable views for COIL-100",
+    "strong_cutoff": 0.9
+  },
+  "manifest_sha256": "1e80f6acb5ea2afc405478f68ce63275df627d5d9a39e8896eb83f58b219c536"
+}

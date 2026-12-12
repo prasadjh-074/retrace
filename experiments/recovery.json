@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "fault": "SIGKILL after Redis delivery and before PostgreSQL commit",
+  "recovery_seconds": 15.16410829196684,
+  "idle_reclaim_ms": 15000,
+  "retry_errors": 0,
+  "pending_after": 0,
+  "durable_notification_state": "delivered"
+}

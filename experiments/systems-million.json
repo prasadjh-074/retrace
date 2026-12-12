@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "kind": "systems",
+  "dataset": "synthetic vectors",
+  "workload": "clustered",
+  "seed": 470,
+  "threads": 4,
+  "created_at": "2026-12-12T05:44:28.204118+00:00",
+  "machine": {
+    "os": "macOS-26.2-arm64-arm-64bit",
+    "processor": "arm64",
+    "ram_bytes": 17179869184,
+    "faiss": "1.12.0"
+  },
+  "results": [
+    {
+      "records": 1000000,
+      "algorithm": "flat",
+      "parameters": {},
+      "dimension": 512,
+      "queries": 100,
+      "training_seconds": 0.0,
+      "construction_seconds": 1.20979700202588,
+      "insertions_per_second": 467580.9718080412,
+      "queries_per_second": 22.747418839310157,
+      "latency_ms": {
+        "p50": 43.76627050805837,
+        "p95": 46.89734615967609,
+        "p99": 48.09302486362867
+      },
+      "ann_recall_at_10": 1.0,
+      "serialized_bytes": 2056000090,
+      "rss_before_bytes": 42909696,
+      "rss_after_insertion_bytes": 5139742720,
+      "process_peak_rss_bytes": 5692096512,
+      "reload_seconds": 1.3757955830078572,
+      "reload_preserved_first_query": true,
+      "compression_vs_exact": 1.0
+    },
+    {
+      "records": 1000000,
+      "algorithm": "hnsw",
+      "parameters": {
+        "m": 24,
+        "ef_construction": 80,
+        "ef_search": 128
+      },
+      "dimension": 512,
+      "queries": 100,
+      "training_seconds": 0.0,
+      "construction_seconds": 100.69013362401165,
+      "insertions_per_second": 5568.199373744968,
+      "queries_per_second": 3263.2061603647257,
+      "latency_ms": {
+        "p50": 0.2770000137388706,
+        "p95": 0.4655163676943627,
+        "p99": 0.5880568956490608
+      },
+      "ann_recall_at_10": 0.9810000000000001,
+      "serialized_bytes": 2264167067,
+      "rss_before_bytes": 43040768,
+      "rss_after_insertion_bytes": 4397694976,
+      "process_peak_rss_bytes": 4870963200,
+      "reload_seconds": 1.499674667022191,
+      "reload_preserved_first_query": true,
+      "compression_vs_exact": 0.9080602398851162
+    },
+    {
+      "records": 1000000,
+      "algorithm": "ivfpq",
+      "parameters": {
+        "nlist": 1000,
+        "subquantizers": 64,
+        "bits": 8,
+        "nprobe": 83,
+        "training_size": 39000
+      },
+      "dimension": 512,
+      "queries": 100,
+      "training_seconds": 2.127782166993711,
+      "construction_seconds": 25.05245824996382,
+      "insertions_per_second": 43373.67656418667,
+      "queries_per_second": 706.4096704374864,
+      "latency_ms": {
+        "p50": 1.410021010087803,
+        "p95": 1.5654305927455425,
+        "p99": 1.6090410441393033
+      },
+      "ann_recall_at_10": 0.10200000000000001,
+      "serialized_bytes": 74580468,
+      "rss_before_bytes": 42991616,
+      "rss_after_insertion_bytes": 2342420480,
+      "process_peak_rss_bytes": 2353889280,
+      "reload_seconds": 0.04841370799113065,
+      "reload_preserved_first_query": true,
+      "compression_vs_exact": 27.567540740023247
+    }
+  ],
+  "complete": true
+}
